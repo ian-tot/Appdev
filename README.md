@@ -57,3 +57,17 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+## DB Reset Command
+
+To reset the database locally:
+
+cd scripts/db
+powershell -ExecutionPolicy RemoteSigned -File reset.ps1
+
+This will:
+- Start the Docker container
+- Run php artisan migrate:fresh --seed
+- Clear application caches
+
+Environment: local only
